@@ -1,0 +1,4277 @@
+[
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "2zopverj0pivx",
+    "questionText": "User-controlled workflows that are triggered through UI interactions like button clicks or slash commands. This definition describes which MCP primitive?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284939",
+        "choiceText": "Prompts",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "1fhhiycu5f4o",
+    "questionText": "What does \"transport agnostic\" mean in the context of MCP communication?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284945",
+        "choiceText": "MCP clients and servers can communicate using different methods like HTTP, WebSockets, or standard input/output",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "1nipdv3x6ccg5",
+    "questionText": "What are Resources in the context of MCP?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284942",
+        "choiceText": "App-controlled data access for UI purposes or adding context to conversations",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "2g0te0x1pbrhf",
+    "questionText": "In MCP architecture, what is the relationship between MCP Clients and MCP Servers?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284953",
+        "choiceText": "MCP Clients connect to MCP Servers that contain tools, prompts, and resources",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "1ijy8hjn3x7pc",
+    "questionText": "What is Model Context Protocol (MCP)?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284957",
+        "choiceText": "A communication layer that provides Claude with context and tools without requiring tedious integration code",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "u5amvnv0yqjr",
+    "questionText": "What is the MCP Server Inspector?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284963",
+        "choiceText": "A browser-based interface for testing and debugging MCP servers in real-time",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "13ebrrdalzstz",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289276",
+    "quizId": "15mjva17rqdy7",
+    "questionId": "294uisk6ovn0v",
+    "questionText": "Which of the following correctly describes Tools in MCP?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284967",
+        "choiceText": "Model-controlled functions that Claude decides when to call",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "18lm2d3tpv43r",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289293",
+    "quizId": "3np9r4mvppx6e",
+    "questionId": "13vud96joatbg",
+    "questionText": "You're building a chat app and users complain that responses take too long to appear. What feature should you implement?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285167",
+        "choiceText": "Use streaming to show text as it's generated",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "18lm2d3tpv43r",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289293",
+    "quizId": "3np9r4mvppx6e",
+    "questionId": "2ag12yadk90xe",
+    "questionText": "You're using Claude to extract data from documents and need the same consistent format every time. What temperature setting should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285168",
+        "choiceText": "Temperature close to 0 for consistent, predictable outputs",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "18lm2d3tpv43r",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289293",
+    "quizId": "3np9r4mvppx6e",
+    "questionId": "u4rbakcja1kf",
+    "questionText": "You want to build a customer service bot that only talks about your company's products and stays professional. What's the best approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285176",
+        "choiceText": "Use a system prompt that makes Claude act like a customer service representative",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "18lm2d3tpv43r",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289293",
+    "quizId": "3np9r4mvppx6e",
+    "questionId": "2wev2cl3y8gov",
+    "questionText": "You're building a chatbot where users ask follow-up questions. A user asks \"What's 2+2?\" and then asks \"Add 5 to that.\" What do you need to do for the second question to make sense?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285173",
+        "choiceText": "Send both the first question and Claude's previous answer along with the second question",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "2d82yjyosgbpw",
+    "questionText": "You've created an MCP server and want to test your tools before connecting them to Claude. What's the best way to do this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284588",
+        "choiceText": "Use the MCP Inspector in your browser",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "15z6kvwn030i4",
+    "questionText": "You're building a document system where users can type @document_name to reference files. What MCP feature is best for exposing the document contents?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284595",
+        "choiceText": "Resources",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "28s1upfpha75s",
+    "questionText": "Your MCP server and client need to communicate. What's the most common way they connect during development?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284596",
+        "choiceText": "Through standard input/output on the same machine",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "3u3s5j5w1pkvl",
+    "questionText": "You're building a chatbot that needs to access GitHub data. What is the main benefit of using MCP instead of writing your own GitHub integration?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284599",
+        "choiceText": "MCP handles the tool definitions and execution for you",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "15rme3yjeaqzy",
+    "questionText": "You want to create a tool for your MCP server that reads document contents. Using the Python SDK, what's the easiest way to define this tool?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284606",
+        "choiceText": "Use the @mcp.tool decorator on a function",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1adz374v8mrr0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289126",
+    "quizId": "3ca201zhxzju3",
+    "questionId": "1aav2ulwe411o",
+    "questionText": "You want to provide users with a high-quality, pre-tested instruction for formatting documents. What MCP feature should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284612",
+        "choiceText": "Prompts",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "dohsnuxko3fl",
+    "questionText": "What is a tool function in the context of Claude's tool use system?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284690",
+        "choiceText": "A plain function that gets executed when Claude needs additional information or needs to perform an action",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "2n5hsps8j1ei5",
+    "questionText": "You're improving a prompt that isn't working well. What should you do after applying a prompt engineering technique?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284688",
+        "choiceText": "Use prompt evaluations to see if it actually improved",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "p53rbuvv6qiy",
+    "questionText": "You're making a math tutoring app. You want Claude to give hints instead of direct answers. What should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284695",
+        "choiceText": "A system prompt explaining Claude should act like a tutor",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "3oepq0d2j4lp9",
+    "questionText": "You want Claude to write very creative, unpredictable stories. What temperature setting should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284697",
+        "choiceText": "1.0 (very high)",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "32b31a3vjawlh",
+    "questionText": "You want an AI to write a product description. Which opening is most clear and direct?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284702",
+        "choiceText": "\"Write a product description for running shoes.\"",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "1xqfhur08atw0",
+    "questionText": "You want to measure how well your AI prompt actually works in practice. Which approach should you focus on?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284714",
+        "choiceText": "Prompt evaluation with automated testing",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "1apa44s3i9ob2",
+    "questionText": "You're building a web app that talks to Claude. Where should you store your API key?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284730",
+        "choiceText": "On your server, hidden from users",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "d3laeqn81t7c",
+    "questionText": "What is a model grader in prompt evaluation?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284709",
+        "choiceText": "Another AI model used to assess the quality of outputs",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "32h6pnomj5oj9",
+    "questionText": "You're asking an AI to analyze both customer reviews and sales data. How should you organize this information in your prompt?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284720",
+        "choiceText": "Use XML tags like <reviews> and <sales_data> to separate them",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "sbzaya2jrqeq",
+    "questionText": "You want to send a message to Claude through the API. Which four things do you absolutely need to include?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284710",
+        "choiceText": "API key, model name, messages, and max tokens",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "2s4ze8dxyz4x2",
+    "questionText": "What is the primary purpose of tool use in Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284712",
+        "choiceText": "To allow Claude to access real-time information and external systems beyond its training data",
+        "question": 11
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "3p0c339ds7wfw",
+    "questionText": "You're running a prompt evaluation. After getting responses from Claude, what's the next step in the typical workflow?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284725",
+        "choiceText": "Feed the responses through a grader for scoring",
+        "question": 12
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "1ypyonxonwr2g",
+    "questionText": "You ask Claude \"What is pizza?\" and it answers. Then you ask \"What toppings are popular?\" but Claude doesn't know you're still talking about pizza. What's the problem?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284726",
+        "choiceText": "You need to send the whole conversation history with each request",
+        "question": 13
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "2rhwa6pzpik4d",
+    "questionText": "What is the primary difference between an MCP Server and an MCP Client in terms of their roles?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284734",
+        "choiceText": "MCP Servers contain tools, prompts, and resources while MCP Clients act as the communication bridge to access those tools",
+        "question": 14
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "32xkqx4h0mk13",
+    "questionText": "Which of the following best describes Computer Use in the context of Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284742",
+        "choiceText": "A capability that lets Claude interact directly with desktop environments like a human would",
+        "question": 15
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "d25xrna4skh6",
+    "questionText": "What does \"transport agnostic\" mean in the context of MCP communication?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284738",
+        "choiceText": "MCP clients and servers can communicate using different methods like HTTP or standard input/output",
+        "question": 16
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "1qqsw0sxvtrpj",
+    "questionText": "What is the primary purpose of a batch tool in Claude's tool system?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284744",
+        "choiceText": "To accept multiple tool calls and execute them simultaneously",
+        "question": 17
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "14a3y6xt79j8d",
+    "questionText": "Claude responds to your request with both explanatory text and a tool use block. What type of message structure is this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284752",
+        "choiceText": "A multi-block message with different content types",
+        "question": 18
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "fkd0uu0eqz3h",
+    "questionText": "You're building an app where users need to verify information Claude provides from documents. What feature should you enable?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284757",
+        "choiceText": "Citations",
+        "question": 19
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "1ridx95x6y944",
+    "questionText": "When should you choose workflows over agents for handling user tasks?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284760",
+        "choiceText": "When you can picture the exact flow or steps Claude should go through to solve a problem",
+        "question": 20
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "xtvfymvhb63s",
+    "questionText": "Which of the following best describes why environment inspection is crucial for AI agents?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284769",
+        "choiceText": "It allows agents to observe and understand the results of their actions",
+        "question": 21
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "3p7fu9sh3ghvn",
+    "questionText": "What is the Model Context Protocol (MCP)?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284770",
+        "choiceText": "A communication layer that provides Claude with context and tools without requiring tedious integration code",
+        "question": 22
+      }
+    ]
+  },
+  {
+    "lessonId": "1b39v3g81yj6b",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/290899",
+    "quizId": "10zqzu693lat7",
+    "questionId": "k6abw5xdb9s5",
+    "questionText": "You keep sending the same long document to Claude with different questions. How can you make this faster and cheaper?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284775",
+        "choiceText": "Use prompt caching with cache breakpoints",
+        "question": 23
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "21i96s2q53yr7",
+    "questionText": "When Claude wants to use a tool, it sends back a response that's different from usual. What does this response contain?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284873",
+        "choiceText": "Both text blocks and tool use blocks",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "648t4rz7b9jj",
+    "questionText": "You want to create a tool that gets the current time. What type of code do you need to write?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284876",
+        "choiceText": "A regular Python function",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "pkrbn20htblb",
+    "questionText": "A user asks Claude \"What day will it be 30 days from today?\" To answer this, Claude needs to use multiple tools. What happens?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284881",
+        "choiceText": "Claude calls tools in sequence - first getting today's date, then adding 30 days",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "lmreybj82e6c",
+    "questionText": "Sarah asks Claude \"What's the weather like today?\" but Claude says it doesn't have current weather data. What would solve this problem?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284885",
+        "choiceText": "Giving Claude access to tools that fetch current data",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "23leghwhlg3lg",
+    "questionText": "You're building a chat app with Claude. A user asks for today's stock prices, but Claude responds \"I don't have access to current stock information.\" What's the core problem?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284891",
+        "choiceText": "Claude only knows information from its training data",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "28lorv4cfb7yd",
+    "questionText": "You want to give Claude the ability to search the web for current information. What do you need to implement?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284889",
+        "choiceText": "Just a simple schema - Claude handles the searching",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1bjej8mhh9zxn",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289280",
+    "quizId": "3g4svyo07ngta",
+    "questionId": "anm1x6aroufi",
+    "questionText": "You've written a Python function for Claude to use. What else do you need so Claude knows how to call it?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284898",
+        "choiceText": "A JSON schema describing the function",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "3158y3baqwgyq",
+    "questionText": "According to the AI Fluency Framework, what does AI Fluency mean?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296347",
+        "choiceText": "The ability to work with AI effectively, efficiently, ethically, and safely",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "2ydy58t0lo2k9",
+    "questionText": "The four core competencies in the AI Fluency Framework are known as \"The 4 Ds.\" Which of the following lists all four correctly?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296351",
+        "choiceText": "Delegation, Description, Discernment, Diligence",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "2w6i2jlo3l1vs",
+    "questionText": "Which competency focuses primarily on deciding what work should be done by AI versus what should be handled by humans?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296355",
+        "choiceText": "Delegation",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "vuk9j9f7e6dc",
+    "questionText": "According to the framework, what is the primary focus of the Diligence competency?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296359",
+        "choiceText": "Responsible AI use, transparency, and accountability",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "1j2ohop14mmgy",
+    "questionText": "Which of the following best describes \"Problem Awareness\" within the Delegation competency?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296363",
+        "choiceText": "Clearly defining your goals and understanding what work is needed before involving AI",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "23j5nx3kok00s",
+    "questionText": "Which competency focuses on communicating clearly with AI systems about what you want, how you want it done, and how you want to interact?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296367",
+        "choiceText": "Description",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "11nfpab6axpz6",
+    "questionText": "Which of the following best describes \"Product Description\" within the Description competency?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296371",
+        "choiceText": "Clearly defining what you want the AI to create or provide",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "7v1nirq8x27h",
+    "questionText": "Which competency involves critically evaluating AI outputs, processes, and behaviors to ensure quality and appropriateness?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296375",
+        "choiceText": "Discernment",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "1ywmpnih3zh6y",
+    "questionText": "Which of the following best describes \"Process Discernment\" within the Discernment competency?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296379",
+        "choiceText": "Assessing whether the AI's reasoning process and problem solving approach is effective",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "1dkhl4zct08w6",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-framework-foundations/309598",
+    "quizId": "2dqdx3diltrnq",
+    "questionId": "6yzhdiha3f00",
+    "questionText": "Which of the following best describes \"Transparency Diligence\" within the Diligence competency?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "296383",
+        "choiceText": "Being open and honest about AI's role in your work with those who need to know",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "1i2ptertolhqw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289279",
+    "quizId": "1x53lzdwoipku",
+    "questionId": "zt9pfaq8wmps",
+    "questionText": "You've learned techniques for writing better prompts, but now you want to measure how well they actually work. What do you need?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284817",
+        "choiceText": "Prompt evaluation methods",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1i2ptertolhqw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289279",
+    "quizId": "1x53lzdwoipku",
+    "questionId": "1e3o9cxj1wphm",
+    "questionText": "You need test cases for your prompt evaluation but don't want to write them all by hand. What's a good alternative?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284831",
+        "choiceText": "Use Claude to generate test cases automatically",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1i2ptertolhqw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289279",
+    "quizId": "1x53lzdwoipku",
+    "questionId": "a8nnlxfazu0l",
+    "questionText": "You write a prompt and test it twice with your own inputs. It looks good, so you deploy it. What's the main risk?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284832",
+        "choiceText": "Users might provide unexpected inputs that break it",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1i2ptertolhqw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289279",
+    "quizId": "1x53lzdwoipku",
+    "questionId": "386ocxod96tt1",
+    "questionText": "In a typical evaluation workflow, what happens right after you feed your prompts through Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284837",
+        "choiceText": "You feed the responses through a grader",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "1rgoqlgwfw0ps",
+    "questionText": "What is the fundamental limitation of language models that necessitates the use of a tool system in coding assistants?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "294625",
+        "choiceText": "They can only process text input/output and cannot directly interact with external systems",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "vq81cfs6k0k6",
+    "questionText": "What permission configuration is required when integrating MCP servers with Claude Code in GitHub Actions?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "294621",
+        "choiceText": "Each MCP server tool must be individually listed in the permissions",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "2se6hwpp0lpga",
+    "questionText": "What is the primary difference between Plan Mode and Thinking Mode in Claude Code?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "294635",
+        "choiceText": "Plan Mode handles breadth (multi-step tasks) while Thinking Mode handles depth (complex logic)",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "1q6il95c9uaw",
+    "questionText": "Which of the following correctly describes the three types of Claude.md files and their usage?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "294632",
+        "choiceText": "Project level (shared with team, committed), Local level (personal, not committed), Machine level (global for all projects)",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "1v0y9fez246ew",
+    "questionText": "How do you create a custom command in Claude Code that accepts runtime parameters?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "294639",
+        "choiceText": "Include $ARGUMENTS placeholder in the markdown command file",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "272s3ngyrel1",
+    "questionText": "Which type of hook can prevent a tool call from happening if certain conditions are met?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "298505",
+        "choiceText": "PreToolUse hook",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "3cf0gjsofj4i1",
+    "questionText": "A developer wants to prevent Claude from reading sensitive .env files. Which type of hook should they set up, and what tool names would they likely match?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "298509",
+        "choiceText": "PreToolUse hook, matching Read and Grep",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "1pykr7isuil0p",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-code-in-action/308391",
+    "quizId": "2gg8ful57d4rn",
+    "questionId": "26ss5srtp6dhj",
+    "questionText": "What is the primary purpose of hooks in Claude Code?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "298512",
+        "choiceText": "To run commands before or after Claude executes a tool.",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "1s8qcdslqjxlj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289121",
+    "quizId": "yv8u7ur4aewb",
+    "questionId": "2q6umnvcybxnj",
+    "questionText": "You want Claude to create a workout plan. Which opening line works better?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "286678",
+        "choiceText": "\"Create a 30-minute workout plan for beginners\"",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1s8qcdslqjxlj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289121",
+    "quizId": "yv8u7ur4aewb",
+    "questionId": "11l2er7hml7r8",
+    "questionText": "Claude keeps missing sarcastic comments when analyzing social media posts. What's the best way to fix this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "286682",
+        "choiceText": "Provide examples showing sarcastic posts labeled as negative",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1s8qcdslqjxlj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289121",
+    "quizId": "yv8u7ur4aewb",
+    "questionId": "1swm13hfy0w52",
+    "questionText": "What is prompt engineering?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "286693",
+        "choiceText": "Improving a prompt to get more reliable, higher-quality outputs",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1s8qcdslqjxlj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289121",
+    "quizId": "yv8u7ur4aewb",
+    "questionId": "2kulzr3nedivo",
+    "questionText": "\"Providing sample input/output pairs to guide AI responses\" describes which prompt engineering technique?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "286689",
+        "choiceText": "One-shot or multi-shot prompting",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1s8qcdslqjxlj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289121",
+    "quizId": "yv8u7ur4aewb",
+    "questionId": "2tbvbjcef7bgm",
+    "questionText": "What is the main purpose of using XML tags in prompts?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "286694",
+        "choiceText": "To add structure and clarity, especially when including large amounts of content",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "3jmn0a8j1e333",
+    "questionText": "You're setting up a system to handle large documents. Instead of using everything at once, you break documents into smaller pieces and search for relevant ones. What is this approach called?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284904",
+        "choiceText": "The chunking approach",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "1ql8e6vzfratj",
+    "questionText": "You try to include a massive 800-page document directly in your Claude prompt. What problems will you likely face?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284905",
+        "choiceText": "There are hard limits on text length, reduced effectiveness, and higher costs",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "wgsxicn0k6nk",
+    "questionText": "You have an 800-page financial report and want to ask Claude specific questions about it. What does RAG help you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284915",
+        "choiceText": "Find and include only the relevant sections for each question",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "2my15g5ngowp8",
+    "questionText": "You send the text \"The cat is happy\" to an embedding model. What do you get back?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284919",
+        "choiceText": "A long list of numbers",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "gzb0jr3pw0hj",
+    "questionText": "What problem does contextual retrieval solve in RAG systems?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284922",
+        "choiceText": "It addresses the issue of chunks losing their connection to broader document context when documents are split",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "25d1ukay44oqx",
+    "questionText": "You have search results from both semantic search and BM25 search. They use different scoring systems. How do you combine them into one ranked list?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284923",
+        "choiceText": "Use Reciprocal Rank Fusion (RRF) based on rank positions",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "2a4iveynpmu98",
+    "questionText": "What is the purpose of re-ranking in RAG pipelines?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284928",
+        "choiceText": "To use an LLM to intelligently reorder search results after initial retrieval",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "1u47tk070khpw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289277",
+    "quizId": "188boqc7c1gal",
+    "questionId": "234in1whwnoqc",
+    "questionText": "You're searching for a specific incident ID like \"INC-2023-Q4-011\" in your documents. Semantic search isn't finding it well. What additional search method would help?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284933",
+        "choiceText": "BM25 lexical search for exact term matching",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "3fnnrphrfkifm",
+    "questionText": "You're giving your AI a long document to analyze along with your instructions. What would help the AI understand your prompt better?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284856",
+        "choiceText": "Use XML tags like `<document>` and `<instructions>`",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "16p057nozgxl2",
+    "questionText": "You want your AI to write a book review. Which approach would be more helpful?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284844",
+        "choiceText": "\"Write a book review that's 300 words, includes plot summary, mentions two characters, and gives a rating\"",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "3af8aosxhlhbw",
+    "questionText": "You want to improve a prompt that isn't working well. What should you do first after writing your initial prompt?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284859",
+        "choiceText": "Test it and measure how well it performs",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "19v8mi905yxip",
+    "questionText": "Your evaluation report shows your prompt scored poorly on \"missing calorie information\" across multiple test cases. What does this tell you?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284865",
+        "choiceText": "You need to specifically tell your prompt to include calorie information",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "5zw58tadfi1v",
+    "questionText": "You want your AI to detect sarcasm in social media posts, but it keeps missing sarcastic comments. What would help most?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284870",
+        "choiceText": "Show it examples of sarcastic posts with correct labels",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "24gjj5u8vixh0",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289278",
+    "quizId": "3fmxbk7fuvs5e",
+    "questionId": "n2zwwclow7qg",
+    "questionText": "Why is the first line of your prompt considered the most important part?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285002",
+        "choiceText": "It sets the stage for everything that follows and should be clear and direct",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "2hqe594t2k643",
+    "questionText": "You're building an agent with tools. Which approach will give Claude the most flexibility to handle unexpected requests?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284621",
+        "choiceText": "Provide abstract tools like \"read_file\", \"write_file\", and \"run_command\"",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "1qbe4gsidjlsh",
+    "questionText": "You want Claude to write a report, then check if it's good enough, and improve it if needed. What pattern are you using?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284622",
+        "choiceText": "Evaluator-Optimizer pattern",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "3imjvjf5dmo2h",
+    "questionText": "Your app generates different types of social media content. Programming topics need educational scripts, while sports topics need entertainment-focused content. What pattern should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284626",
+        "choiceText": "Route requests to specialized processing pipelines",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "2nqnjbnknul6b",
+    "questionText": "Claude keeps ignoring some of your rules when you give it a long prompt with many requirements. What workflow approach would help?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284632",
+        "choiceText": "Chain the task into focused sequential steps",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "dndmnyqpigd2",
+    "questionText": "You need Claude to recommend the best material for a part by considering metal, plastic, ceramic, and wood options. Each material has different criteria. What's the best approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284636",
+        "choiceText": "Send separate requests for each material type in parallel",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "1cntqinbi55hb",
+    "questionText": "You need to choose between a workflow and an agent for your app. Reliability and predictable results are most important to you. Which should you pick?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284639",
+        "choiceText": "Use a workflow since it's more reliable and testable",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "26xnuarq6jd91",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289130",
+    "quizId": "vngb68lo2xzi",
+    "questionId": "3myc8y10em4iz",
+    "questionText": "You're building an app where users upload photos of damaged car parts and always get repair cost estimates. You know exactly what steps are needed each time. What should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284649",
+        "choiceText": "A workflow with predetermined steps",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "t6ctgoh0pmac",
+    "questionText": "You want Claude to analyze a product image for 6 different materials at once. Instead of one huge prompt, what should you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285025",
+        "choiceText": "Send 6 separate requests in parallel, then combine results",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "1zmx8nzdwgu25",
+    "questionText": "You're building a system where Claude creates content, then checks if it's good enough, then improves it if needed. What pattern is this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285029",
+        "choiceText": "Evaluator-optimizer",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "2o1f93l9uktgf",
+    "questionText": "You're building an app where users upload photos and always get the same 4-step process to enhance them. Which approach should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285035",
+        "choiceText": "A workflow with predefined steps",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "1qsq4hy924lhh",
+    "questionText": "Your app needs to handle both \"cooking recipes\" and \"workout routines\" with completely different styles. What pattern helps?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285038",
+        "choiceText": "Routing - categorize first, then use specialized prompts",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "20finak50y8ru",
+    "questionText": "What defines an agent when working with Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285042",
+        "choiceText": "A setup where Claude is given a goal and tools, then figures out how to complete the goal",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "t95lgwpnpy72",
+    "questionText": "What is environment inspection in the context of AI agents?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285049",
+        "choiceText": "Claude's ability to observe and understand the results of its actions",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "274599o6h6s",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289274",
+    "quizId": "2qef021l0od8u",
+    "questionId": "16dpoa43spuqe",
+    "questionText": "You're building an agent. In general, should you give it a \"Refactor Code\" tool or basic tools like \"read file\" and \"write file\"?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285053",
+        "choiceText": "Basic tools - they're more flexible",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "2ex0iavsppk3z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289296",
+    "quizId": "1piec2kk9pg8c",
+    "questionId": "93hcj4s20q0t",
+    "questionText": "When using tools, what happens right after Claude asks for specific external data?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285302",
+        "choiceText": "Your server runs code to fetch the requested information",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2ex0iavsppk3z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289296",
+    "quizId": "1piec2kk9pg8c",
+    "questionId": "z8xstjznbw3i",
+    "questionText": "You want to force Claude to use a specific tool for data extraction. Which toolChoice setting should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285305",
+        "choiceText": "{\"toolChoice\": {\"tool\": {\"name\": \"tool-name\"}}}",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2ex0iavsppk3z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289296",
+    "quizId": "1piec2kk9pg8c",
+    "questionId": "1z57edqgg68lh",
+    "questionText": "You ask Claude \"What's the weather today?\" but it says it doesn't have current weather information. What would tools help Claude do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285308",
+        "choiceText": "Access live weather data from external sources",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2ex0iavsppk3z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289296",
+    "quizId": "1piec2kk9pg8c",
+    "questionId": "2o5imshn5m8y5",
+    "questionText": "You're writing a tool function for Claude. What's the most important thing to include when creating the JSON schema?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285313",
+        "choiceText": "Detailed descriptions of what the tool does and its parameters",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "3vtg56tjvtfwx",
+    "questionText": "You're building a chat app that talks to Claude. Where should you put your API key?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284792",
+        "choiceText": "On your secure server",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "1j5zimhow7ku5",
+    "questionText": "What is the primary purpose of a system prompt when working with Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284793",
+        "choiceText": "To provide instructions that customize Claude's tone, style, and approach",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "3o9gpu9ak5rlf",
+    "questionText": "Your users complain that your chat app feels slow because they wait 20 seconds staring at a loading spinner, then a bunch generated text suddenly appears. What feature should you add to fix this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284795",
+        "choiceText": "Response streaming",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "gvytnpdy7iu4",
+    "questionText": "You want Claude to generate only clean JSON code without any explanations or markdown formatting. Which combination of techniques works best?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284805",
+        "choiceText": "Prefill with \"{\" and use \"```\" as a stop sequence",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "2bge6yssd5lh",
+    "questionText": "You're building a chatbot to answer factual questions about your company. You want consistent, reliable answers every time. What temperature setting should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284794",
+        "choiceText": "0.1 (low temperature)",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "x9dy11rahah8",
+    "questionText": "Claude reads your message \"I love quantum physics.\" What happens first?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284804",
+        "choiceText": "Claude breaks the text into smaller pieces called tokens",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "2fg59edsnztei",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289281",
+    "quizId": "3txyy9zneiwkb",
+    "questionId": "v6fwk2p1n65t",
+    "questionText": "You ask Claude \"What's the best programming language?\" but you want it to specifically argue for Python. What technique helps you control this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284814",
+        "choiceText": "Add an assistant message starting with \"Python is the best because\"",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "l9je4f8tcay9",
+    "questionText": "When Extended Thinking is enabled, what two parts will Claude's response contain?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284969",
+        "choiceText": "A thinking block and a text block",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "oy9dne8pmd28",
+    "questionText": "You ask Claude \"How many marbles are in this image?\" but get the wrong count. What's the best way to improve accuracy?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284978",
+        "choiceText": "Provide detailed counting steps and methodology",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "16k40gub1j8m3",
+    "questionText": "What's the minimum amount of content needed for caching to work?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284986",
+        "choiceText": "1024 tokens",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "1qc6g4kyrtxgy",
+    "questionText": "You want to cache your tool definitions. Where should you place the cache breakpoint?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284987",
+        "choiceText": "On the last tool in your list",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "2axgz0p7vtol6",
+    "questionText": "How does prompt caching work?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284995",
+        "choiceText": "It reuses computational work from previous requests",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2fmqgsc8hzc8",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/289275",
+    "quizId": "1qs1bvsvvnap8",
+    "questionId": "j50wsjmb7fof",
+    "questionText": "You're building an app where users ask questions about documents. What's the main benefit of enabling citations?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284994",
+        "choiceText": "It shows users exactly where information came from",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "25yus45w06959",
+    "questionText": "You're starting to use Claude Code on a new project. What should you run first to help Claude understand your codebase?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284555",
+        "choiceText": "/init to scan the project",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "1fj75wwxpjttn",
+    "questionText": "\"A system that allows Claude Code to connect to external services and tools to expand its capabilities.\" This definition describes which term?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284558",
+        "choiceText": "Model Context Protocol (MCP)",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "1iys88bilnfmo",
+    "questionText": "You want Claude Code to build a new feature. What's the most effective approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284564",
+        "choiceText": "Give context, ask for a plan, then implement",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "2jteh6yrqnlhg",
+    "questionText": "You want Claude Code to read PDF files in your project. What would help you add this capability?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284568",
+        "choiceText": "Connect an MCP server with document tools",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "1vqtyb17yjwnm",
+    "questionText": "You want to run multiple Claude instances at the same time on the same project. What's the main problem you need to solve?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284582",
+        "choiceText": "Claude instances will conflict when editing the same files",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "165fjhcxrl25d",
+    "questionText": "How does Computer Use work in relation to Claude's tool system?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284583",
+        "choiceText": "It's implemented as a special tool that follows the same tool use pattern as other Claude tools",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "2j2hmtvzpo00z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289125",
+    "quizId": "1fqbn4hlmtdj8",
+    "questionId": "1f7frngldt8rd",
+    "questionText": "You want to give each Claude instance its own workspace using Git. Which Git feature should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284581",
+        "choiceText": "Git worktrees",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "2pbsapki6esll",
+    "questionText": "You want to send a request to Claude's API. What's the minimum information you must include?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284391",
+        "choiceText": "API key, model name, messages, and max tokens",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "14curhfqscpr9",
+    "questionText": "You ask Claude \"What is pizza?\" and it answers. Then you ask \"What toppings are popular?\" but Claude doesn't understand what you're referring to. What's the problem?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284402",
+        "choiceText": "Claude doesn't remember previous messages",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "1s7f1md9ux4mr",
+    "questionText": "When Claude processes your text, what's the first thing it does?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284403",
+        "choiceText": "Breaks it into smaller chunks called tokens",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "2povm9aedwncm",
+    "questionText": "Users complain your chat app feels slow because they wait 20 seconds staring at a loading spinner, then all the generated text appears at once. What can fix this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284401",
+        "choiceText": "Enabling response streaming",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "20rjbmsjmgjn5",
+    "questionText": "You're building a web app that talks to Claude. Where should you store your API key?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284408",
+        "choiceText": "On your server that users can't access",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "8k8kg4vg1xss",
+    "questionText": "You're building a math tutor bot. You want Claude to give hints instead of direct answers. What should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284412",
+        "choiceText": "A system prompt explaining the tutor role",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "hijsd0x8jpht",
+    "questionText": "You want Claude to give very predictable, consistent answers for a factual Q&A app. What temperature setting should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284415",
+        "choiceText": "Low temperature (near 0.0)",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "2myl95v57vr3c",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289117",
+    "quizId": "2964vftg9ykje",
+    "questionId": "39v7selwoi13z",
+    "questionText": "You're building an app that needs clean JSON from Claude with no extra text or formatting. How do you get just the raw JSON?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284420",
+        "choiceText": "Combine prefilled messages and stop sequences",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "2rdo302dkrbzh",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289295",
+    "quizId": "1cxmndltw0o4j",
+    "questionId": "1q8025lbugod",
+    "questionText": "What is contextual retrieval?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285316",
+        "choiceText": "A technique that adds context to document chunks before storing them to improve search accuracy",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2rdo302dkrbzh",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289295",
+    "quizId": "1cxmndltw0o4j",
+    "questionId": "1trggeh24je1m",
+    "questionText": "What is a vector database in the context of RAG systems?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285319",
+        "choiceText": "A specialized database optimized for storing, comparing, and searching through numerical embeddings",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2rdo302dkrbzh",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289295",
+    "quizId": "1cxmndltw0o4j",
+    "questionId": "1g1uad9ypm41s",
+    "questionText": "You're searching for a specific incident ID \"INC-2023-Q4-011\" in your documents. Semantic search isn't finding it well. What search method would work better?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285330",
+        "choiceText": "BM25 lexical search for exact keyword matching",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2rdo302dkrbzh",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289295",
+    "quizId": "1cxmndltw0o4j",
+    "questionId": "33ibeks5svcua",
+    "questionText": "You send the text \"The cat sat on the mat\" to an embedding model. What do you get back?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285331",
+        "choiceText": "A list of about 1024 numbers representing the meaning",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2rdo302dkrbzh",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289295",
+    "quizId": "1cxmndltw0o4j",
+    "questionId": "4o8k6lynb6y2",
+    "questionText": "You have an 800-page financial report and want to ask an AI specific questions about it. What does RAG help you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285335",
+        "choiceText": "Send only the relevant sections to the AI for each question",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "1obuvs8kgkkal",
+    "questionText": "Which of the following best describes Claude's capabilities?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366666",
+        "choiceText": "Claude is an AI assistant that can help with writing, research, coding, problem-solving, and more",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "3sas8po1cenuw",
+    "questionText": "What is the primary difference between projects and skills?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366663",
+        "choiceText": "Projects store knowledge, skills perform tasks",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "2qhnvw32bcctz",
+    "questionText": "What data can Claude access through connectors?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366646",
+        "choiceText": "Only data you have permission to access",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "3591889ypbsw",
+    "questionText": "Who needs to complete the initial setup before team members can use Enterprise Search?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366676",
+        "choiceText": "An organization Owner (admin)",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "1tbw66hrzhwxa",
+    "questionText": "What happens when your project knowledge base approaches context limits?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366659",
+        "choiceText": "Claude seamlessly enables RAG mode to expand capacity by up to 10x",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "1bwxt5i1396h7",
+    "questionText": "What can you do with a published artifact?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366662",
+        "choiceText": "Share it with anyone via link, and others can \"remix\" it in their own Claude conversations",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "2tmorvvy8lr56",
+    "questionText": "Which three elements make up an effective prompt?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366657",
+        "choiceText": "Setting the stage, defining the task, and specifying rules",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "q882rcrlmj5f",
+    "questionText": "If Claude's response is too generic, what should you try?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366661",
+        "choiceText": "Add more details about your audience, role, or constraints",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "h4akytbtuolp",
+    "questionText": "Which Claude product is best suited for navigating an unfamiliar codebase and automating development tasks?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366660",
+        "choiceText": "Claude Code",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "2wxd9hjmsz51v",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-101/385349",
+    "quizId": "1pkr42t8u63xx",
+    "questionId": "185lapyywujzm",
+    "questionText": "Which of the following tasks is a good candidate for Research mode?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "366682",
+        "choiceText": "Conducting comprehensive market analysis",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "bnc41cj0uqyf",
+    "questionText": "According to the AI Fluency Framework, what does AI Fluency mean?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "308830",
+        "choiceText": "The ability to work with AI effectively, efficiently, ethically, and safely",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "19lql9sp3vhyz",
+    "questionText": "Which of the following is NOT one of the 4Ds in the AI Fluency Framework?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "308836",
+        "choiceText": "Documentation",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "3fohkn9d8x3a3",
+    "questionText": "When using AI to develop learning objectives, what approach does this course recommend?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "308839",
+        "choiceText": "Provide AI with your expertise, context, and standards, then collaborate to refine objectives",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "2o6qud7x0lzb4",
+    "questionText": "When applying Description to AI-assisted assessment design, what should educators consider?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "308843",
+        "choiceText": "Clearly articulating output constraints for your specific assessment, such as format and style",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "1snz26uwkvj4a",
+    "questionText": "Which of the following is an effective example of using Discernment when using AI-generated assessment materials?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "308848",
+        "choiceText": "Critically evaluating AI suggestions against your learning objectives and student needs, adjusting as necessary",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "36nj3rug48ddi",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-educators/326786",
+    "quizId": "1s2o2148p8f6n",
+    "questionId": "u8qmub2nmr8f",
+    "questionText": "What are the benefits of transparency and Diligence in AI assisted course development?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309815",
+        "choiceText": "All of these",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "386rtap2ohqgw",
+    "questionText": "You're building an MCP client to connect your application to an MCP server. What are the two main components you need?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284655",
+        "choiceText": "An MCP Client class and a Client Session",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "3uew0r6o6ti53",
+    "questionText": "Your MCP client needs to find out what tools are available from an MCP server. What message type should it send?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284653",
+        "choiceText": "ListToolsRequest",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "14vtajbh8885c",
+    "questionText": "You've built an MCP server and want to test if your tools work correctly before connecting to a full application. What's the easiest way to do this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284666",
+        "choiceText": "Use the built-in MCP Inspector with `mcp dev mcp_server.py`",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "300488i9alqu8",
+    "questionText": "You're building a chat app where users ask Claude about their GitHub data. Without MCP, what's the main problem you'd face?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284664",
+        "choiceText": "You'd have to write and maintain all the GitHub tool code yourself",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "l5cdj1t6ixkz",
+    "questionText": "You're deciding how to implement a new feature in your MCP server. Users should be able to click a button to trigger a \"summarize document\" workflow. Which MCP primitive should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284669",
+        "choiceText": "Prompts - because users control when to start the workflow",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "q22fwktj8ob1",
+    "questionText": "You're using the Python MCP SDK to create a tool that reads files. What's the easiest way to define this tool?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284674",
+        "choiceText": "Use the @mcp.tool() decorator on a Python function",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "37j9zhykhzg2e",
+    "lessonUrl": "https://anthropic.skilljar.com/introduction-to-model-context-protocol/297196",
+    "quizId": "i21u9dt0azxu",
+    "questionId": "gf1bxtj0es45",
+    "questionText": "You want to create a resource that fetches different documents based on their ID, like docs://documents/report.pdf. What type of resource should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284678",
+        "choiceText": "A templated resource with parameters in the URI",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "3fqhk33ns75zb",
+    "questionText": "Which loop helps you make thoughtful, responsible choices about when and how to use AI?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358896",
+        "choiceText": "The Delegation-Diligence loop",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "3dc2xjclblqf5",
+    "questionText": "What are the four competencies in the 4D Framework?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358903",
+        "choiceText": "Delegation, Description, Discernment, Diligence",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "1q6eu107xfi9b",
+    "questionText": "What are the three types of Diligence discussed in the course?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358906",
+        "choiceText": "Creation, Deployment, and Transparency",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "1xd8rvo2hfn84",
+    "questionText": "When deciding what to automate with AI, what question should guide your decision?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358912",
+        "choiceText": "\"Should AI do this?\"",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "354znbjwwr58o",
+    "questionText": "What should you do before sharing sensitive data with AI tools?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358911",
+        "choiceText": "Review the terms and conditions of the AI tool",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "1kbjnndmfiic3",
+    "questionText": "What does AI Fluency mean?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358913",
+        "choiceText": "The ability to use AI in ways that are efficient, effective, ethical, and safe",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "12aqnufykg88o",
+    "questionText": "What does being \"the human in the loop\" mean for nonprofits?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358925",
+        "choiceText": "Ensuring AI serves your mission and maintaining relationships that define your work",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "14m1bl397b4o7",
+    "questionText": "What is the best approach when AI generates a draft for your organization?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358921",
+        "choiceText": "Apply Discernment to verify accuracy and alignment with your voice",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "1m0h170okt1qd",
+    "questionText": "What is one effective way to help AI understand your organization's voice when writing?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358924",
+        "choiceText": "Upload past successful work as examples",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "3e2hhflzj5cl4",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-nonprofits/376934",
+    "quizId": "35zflalaj2p4d",
+    "questionId": "1emg10ykjnpjl",
+    "questionText": "How can you build confidence in AI's data analysis capabilities?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "358930",
+        "choiceText": "Test AI against data where you already know the correct results",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "rnksu53kpc43",
+    "questionText": "You need test data for evaluating your prompt. You want to create realistic examples quickly without writing them all by hand. What's the best approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285237",
+        "choiceText": "Use Claude to automatically generate test cases",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "16u6tvoeu3g4e",
+    "questionText": "You've written a prompt for Claude and want to know if it works well. What's the difference between prompt engineering and prompt evaluation?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285245",
+        "choiceText": "Prompt engineering writes better prompts, prompt evaluation measures how well they work",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "143hrc8g8gis1",
+    "questionText": "In prompt evaluation, what is a \"grader\" used for?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285247",
+        "choiceText": "To give objective scores measuring output quality",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "3hpnxpb82m4d1",
+    "questionText": "You just wrote a prompt for your app. You test it once and it works great, so you decide to use it. What's the main risk with this approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285253",
+        "choiceText": "Users will provide unexpected inputs that break it",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "1iyvvk2406upm",
+    "questionText": "You're running a prompt evaluation. After creating your dataset and feeding questions through Claude, what's the next step?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285255",
+        "choiceText": "Feed the responses through a grader to get scores",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "3dccsfh8ug2m",
+    "questionText": "You're using another AI model to evaluate Claude's responses. To get better scores than just random numbers around 6, what should you ask the grader to provide?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285259",
+        "choiceText": "Strengths, weaknesses, reasoning, and a score",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3ggzuwli75l3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289297",
+    "quizId": "1pfe0a2io1lmt",
+    "questionId": "21edc0ignymsc",
+    "questionText": "You want to check if Claude's output contains certain keywords and has the right length. Which type of grader should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285265",
+        "choiceText": "Code grader",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "15xybyo1nh514",
+    "questionText": "How does the BM25 algorithm prioritize search terms?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284495",
+        "choiceText": "By giving higher importance scores to terms that appear less frequently across documents",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "tzsp18h01khs",
+    "questionText": "What is the main difference between semantic search and lexical search?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284497",
+        "choiceText": "Semantic search uses embeddings to understand meaning, while lexical search looks for exact term matches",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "2aul2v66adlxe",
+    "questionText": "What is a vector database optimized for?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284504",
+        "choiceText": "Storing, comparing, and searching through numerical embeddings",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "2f0gzrx300gnb",
+    "questionText": "What is Retrieval Augmented Generation (RAG)?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284501",
+        "choiceText": "A technique that breaks large documents into chunks and retrieves only relevant pieces when answering questions",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "1p2ll0n2yvkvd",
+    "questionText": "What problem does contextual retrieval solve in RAG systems?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284512",
+        "choiceText": "Chunks losing their connection to the broader document context when split",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "2fihzqv9ckwr1",
+    "questionText": "What is a text embedding?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284510",
+        "choiceText": "A numerical representation of the meaning contained in text",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "39apkju5hf4gs",
+    "questionText": "What is Reciprocal Rank Fusion (RRF) used for in RAG systems?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284516",
+        "choiceText": "Merging and ranking results from multiple search methods",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3jntphzk8ldk3",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289123",
+    "quizId": "3uablh8beinbf",
+    "questionId": "29wryfrei9yb2",
+    "questionText": "When would structure-based chunking work best for your document?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284520",
+        "choiceText": "When you have well-formatted documents with clear headers and sections",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "zkdrrrtotlq0",
+    "questionText": "Your MCP server needs to use Claude to summarize data, but you don't want the server to handle API costs. What feature should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285479",
+        "choiceText": "Sampling",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "2xyv29i2hfz1a",
+    "questionText": "Your MCP tool sends a \"Call Tool Request\" and expects to get back results. What type of message pattern is this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285483",
+        "choiceText": "Request-result message",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "19jiiju4xal03",
+    "questionText": "Your StreamableHTTP server needs to send progress updates to clients, but HTTP doesn't normally allow server-initiated requests. How does StreamableHTTP solve this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285482",
+        "choiceText": "It creates Server-Sent Events (SSE) connections",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "2dod8lorjotwm",
+    "questionText": "A user asks Claude to \"convert video.mp4\" but Claude doesn't know where the file is located. What MCP feature helps solve this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285494",
+        "choiceText": "Roots",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "gs7z1xhmpk66",
+    "questionText": "You want simpler HTTP responses without streaming, just getting the final result as plain JSON. Which flag should you enable?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285508",
+        "choiceText": "json_response=True",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "bbk4rbu798l4",
+    "questionText": "You're developing an MCP server locally and want the simplest way to test communication between client and server on the same machine. Which transport should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285511",
+        "choiceText": "Stdio transport",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "19veebxwd38q1",
+    "questionText": "Which transport method requires both client and server to run on the same machine?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285517",
+        "choiceText": "Stdio transport",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "2bd89s4ayz01a",
+    "questionText": "What are roots in MCP?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285523",
+        "choiceText": "A system that tells MCP servers what files/folders it can access",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "2bivke3ix5pvd",
+    "questionText": "What is the correct sequence for MCP connection initialization?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285528",
+        "choiceText": "Initialize Request → Initialize Result → Initialized Notification",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "3l2afu4imm0y2",
+    "lessonUrl": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics/296301",
+    "quizId": "oiee0rcsftbj",
+    "questionId": "cehjdolu810i",
+    "questionText": "What is sampling in MCP?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285529",
+        "choiceText": "A way for servers to access language models through connected MCP clients",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "1kjii2y6320bk",
+    "questionText": "What is the Files API used for?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284527",
+        "choiceText": "Uploading files ahead of time and referencing them later instead of encoding them directly in messages",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "rcmr6jl0flj9",
+    "questionText": "You're making many requests with the same large system prompt. What feature would make your requests faster and cheaper?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284544",
+        "choiceText": "Prompt caching",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "24egpcrxylny7",
+    "questionText": "What is the primary purpose of citations in Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284532",
+        "choiceText": "To create a clear trail from Claude's response back to specific parts of source documents",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "phc4erwa2gb9",
+    "questionText": "When Claude uses extended thinking, what two parts do you get in the response?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284530",
+        "choiceText": "Reasoning process and final answer",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "167dcmel4ky7f",
+    "questionText": "You want Claude to analyze a PDF document. What's the main difference from sending an image?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284531",
+        "choiceText": "Change the type to \"document\" and media_type to \"application/pdf\"",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "zcvmj51bj6jk",
+    "questionText": "What is a key limitation of Claude's Code Execution tool?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284546",
+        "choiceText": "It has no network access and runs in an isolated Docker container",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3mgzm6llihc0q",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289124",
+    "quizId": "2ndmi5y1dhqp8",
+    "questionId": "32chvt0ohnjal",
+    "questionText": "You want to cache your system prompt. What's the minimum requirement for caching to work?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284553",
+        "choiceText": "The content must be at least 1024 tokens long",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3odhvma06ldvw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289300",
+    "quizId": "2xryui9d0fnsz",
+    "questionId": "z9q04ixotcjz",
+    "questionText": "You send Claude the same long document twice in a row. What does prompt caching help with?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285290",
+        "choiceText": "It saves the computational work from processing the text in the document",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3odhvma06ldvw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289300",
+    "quizId": "2xryui9d0fnsz",
+    "questionId": "1jalmsxux6win",
+    "questionText": "You've optimized your prompt but Claude still isn't accurate enough on a complex task. What should you consider next?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285289",
+        "choiceText": "Use extended thinking to improve accuracy",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3odhvma06ldvw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289300",
+    "quizId": "2xryui9d0fnsz",
+    "questionId": "1zpfmgdottwe9",
+    "questionText": "You want to cache a short message that's 500 tokens long. What will happen?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285297",
+        "choiceText": "It won't be cached because it's too short",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3odhvma06ldvw",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289300",
+    "quizId": "2xryui9d0fnsz",
+    "questionId": "3kq682nw9jvp9",
+    "questionText": "What is an effective technique for increasing Claude's effectiveness with images?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "291693",
+        "choiceText": "Using prompt engineering techniques",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "3ssu92bs58bzq",
+    "questionText": "How can you tell if Claude wants to make another tool call in a conversation?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284460",
+        "choiceText": "Look at the stop_reason field for \"tool_use\"",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "3cxgxi51jhx0o",
+    "questionText": "When Claude uses a tool, what type of message structure does it return?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284461",
+        "choiceText": "Multi-block messages with text and tool use blocks",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "rapotnvm2l7g",
+    "questionText": "What is the main purpose of a JSON schema when working with Claude tools?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284467",
+        "choiceText": "To tell Claude what arguments your function expects and how to use it",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "101il1p5typ65",
+    "questionText": "What problem does the batch tool solve?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284473",
+        "choiceText": "It reduces the number of back-and-forth communications when multiple tools are needed",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "bgr9q9quuzi8",
+    "questionText": "What is the correct sequence of steps in the tool use workflow?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284472",
+        "choiceText": "Initial Request → Tool Request → Data Retrieval → Final Response",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "y5worfkjc0wt",
+    "questionText": "Claude can only access information from its training data by default. What allows Claude to get current, real-time information?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284481",
+        "choiceText": "Using tools to access external information",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3rjwtfcycy9gq",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289122",
+    "quizId": "3iseqffnotyxb",
+    "questionId": "3cqevu9rfuj4d",
+    "questionText": "What makes Claude's built-in text editor and web search tools different from custom tools?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284485",
+        "choiceText": "Claude provides the schema, but you may still need to implement some functionality",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "21fjtule5leqg",
+    "questionText": "You're using Claude to brainstorm creative story ideas and want more variety in the suggestions. What should you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285106",
+        "choiceText": "Increase the temperature setting",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "ulmiuu5fkpku",
+    "questionText": "You wrote a prompt and tested it twice with your own inputs. It worked perfectly both times, so you deployed it to production. What risk does this approach carry?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285107",
+        "choiceText": "Users will provide unexpected inputs that break the prompt",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "2in3sity3qazd",
+    "questionText": "You want to improve your prompt's first line. Instead of \"Can you help me with something about solar panels?\" what would be better?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285119",
+        "choiceText": "\"Write three paragraphs explaining how solar panels work\"",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "25tkeu2yd1bxz",
+    "questionText": "You're asking Claude to analyze a large data file mixed with your instructions. What's the best way to keep things organized?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285115",
+        "choiceText": "Use XML tags like <data> and <instructions>",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "250aeimbbvoy6",
+    "questionText": "You've written a prompt for Claude and want to know if it actually works well. What should you use to get objective measurements of its performance?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285129",
+        "choiceText": "Prompt evaluation methods",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "2tvlxxojn58q0",
+    "questionText": "You want Claude to generate clean JSON without any markdown formatting or extra text. What's the best approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285137",
+        "choiceText": "Prefill with \"```json\" and use \"```\" as a stop sequence",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "26w8m29jcblbt",
+    "questionText": "You ask Claude \"What is pizza?\" then want to follow up with \"Tell me more.\" What do you need to do so Claude remembers the first question?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285140",
+        "choiceText": "Send both the original question and Claude's answer with your new question",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "3k9quym3w421e",
+    "questionText": "You need to check if an AI model's output contains valid Python code. Which type of grader would work best for this task?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285130",
+        "choiceText": "Code grader",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "3dkop3c9tihhp",
+    "questionText": "You want Claude to write a 500-word blog post with three main sections. Which approach gives you the most control over the output?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285127",
+        "choiceText": "Provide specific guidelines about length and structure",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "35ckqpvj5le0j",
+    "questionText": "You're building a chat app where Claude takes 20 seconds to respond. Users complain about staring at a loading screen. What's the best solution?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285141",
+        "choiceText": "Enable response streaming to show text as it generates",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "23vup88jt6isj",
+    "questionText": "You want Claude to act like a friendly teacher instead of giving generic responses. What should you use?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285149",
+        "choiceText": "A system prompt",
+        "question": 11
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "31l4xe5t33b9r",
+    "questionText": "You ask Claude \"Is tea or coffee better?\" but want it to argue for coffee specifically. What should you add to your messages?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285150",
+        "choiceText": "Add an assistant message saying \"Coffee is better because\"",
+        "question": 12
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "3rj4x8ne0r03d",
+    "questionText": "You're making your first API call to Claude. Which four things must you include in every request?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285154",
+        "choiceText": "API Key, Model, Messages, Max Tokens",
+        "question": 13
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "1ec9g84158ljm",
+    "questionText": "You need test cases for your prompt evaluation but don't want to write them all by hand. What's an efficient alternative mentioned in the content?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285159",
+        "choiceText": "Generate test cases automatically using Claude",
+        "question": 14
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "9jxlcm9pgz49",
+    "questionText": "You're building a web app that talks to Claude. Where should you put your API key?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285162",
+        "choiceText": "On your secure server",
+        "question": 15
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "2enrbn6dw041t",
+    "questionText": "What is the primary purpose of tool use in Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285184",
+        "choiceText": "To extend Claude's capabilities beyond its training data by accessing external information",
+        "question": 16
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "28p4wf37tgdzv",
+    "questionText": "You want Claude to detect sarcasm in social media posts. What technique would help Claude understand this tricky task?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285185",
+        "choiceText": "Show examples of sarcastic posts with correct labels",
+        "question": 17
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "1f2i4vittfjmn",
+    "questionText": "A user asks Claude \"What's the current temperature in New York?\" Without tools, what happens?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285190",
+        "choiceText": "Claude says it doesn't have access to current weather information",
+        "question": 18
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "1f5spk8edamqe",
+    "questionText": "A user asks \"What are the company's main risks?\" Your vector database finds cosine similarity scores of 0.95 and 0.3. Which chunk should be retrieved?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285195",
+        "choiceText": "The chunk with 0.95 similarity (more similar)",
+        "question": 19
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "2u3y9zck32v82",
+    "questionText": "You're building a conversation loop with Claude. How do you know when Claude is finished and doesn't need more tools?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285194",
+        "choiceText": "When the stop_reason is not \"tool_use\"",
+        "question": 20
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "5yqpnayvlwdr",
+    "questionText": "You have a 500-page company report and want to ask Claude questions about it. What does RAG help you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285200",
+        "choiceText": "Include only the most relevant sections for each question",
+        "question": 21
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "hpx9glrruz36",
+    "questionText": "When Claude uses a tool, what type of response structure does it return instead of simple text?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285206",
+        "choiceText": "Multi-block messages with text and tool use blocks",
+        "question": 22
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "1fsr7cu8ljpcl",
+    "questionText": "Which temperature setting would be most appropriate for factual responses and coding assistance?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285209",
+        "choiceText": "Low temperature (0.0 - 0.3)",
+        "question": 23
+      }
+    ]
+  },
+  {
+    "lessonId": "3s5jb5mjm9frx",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-google-vertex/290880",
+    "quizId": "2xvz3brg7mz42",
+    "questionId": "2ge3v8fz4lon",
+    "questionText": "What is Retrieval Augmented Generation (RAG)?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285216",
+        "choiceText": "A technique that helps work with large documents by finding and including only the most relevant sections for each question",
+        "question": 24
+      }
+    ]
+  },
+  {
+    "lessonId": "3vyow1b757x6z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289298",
+    "quizId": "2jemgdedkxoxm",
+    "questionId": "1bu1nh0n3sasy",
+    "questionText": "You want an AI to write movie reviews in a specific style. What's the best way to show the AI exactly what you want?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285273",
+        "choiceText": "Give it a sample movie review as an example",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "3vyow1b757x6z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289298",
+    "quizId": "2jemgdedkxoxm",
+    "questionId": "1rigtxymuqkeb",
+    "questionText": "You're improving a prompt that generates workout plans. What should you do after writing your first version?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285271",
+        "choiceText": "Test it, see how well it works, then improve it",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "3vyow1b757x6z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289298",
+    "quizId": "2jemgdedkxoxm",
+    "questionId": "3bwax7rn0fhxh",
+    "questionText": "You're asking an AI to analyze a long customer review mixed in with your instructions. What helps the AI understand which part is the review?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285275",
+        "choiceText": "Put the review between XML tags like <review></review>",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "3vyow1b757x6z",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289298",
+    "quizId": "2jemgdedkxoxm",
+    "questionId": "1vbnmnxr5sv9",
+    "questionText": "You want an AI to write a book summary. Which opening instruction works best?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285276",
+        "choiceText": "Write a three-paragraph summary of this book",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "3fyr6tjm5pkjw",
+    "questionText": "In the linear approach to teaching AI Fluency, students move through the 4Ds in which order?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309386",
+        "choiceText": "Delegation, Description, Discernment, Diligence",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "esq1kk83vybt",
+    "questionText": "The focused approach to teaching AI Fluency involves:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309391",
+        "choiceText": "Deep exploration of a single D at a time",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "11oama8qos7jm",
+    "questionText": "The Delegation-Diligence loop primarily addresses:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309395",
+        "choiceText": "Strategic and ethical decision-making",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "21fs5sab298br",
+    "questionText": "The Description-Discernment loop focuses on:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309399",
+        "choiceText": "Tactical, iterative collaboration",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "1i01in7opp3uv",
+    "questionText": "The non-linear approach to teaching AI Fluency involves:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309401",
+        "choiceText": "Teaching all 4Ds as an interconnected network",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "2ci7zbfg35lz6",
+    "questionText": "Outcome-based assessment primarily focuses on:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309406",
+        "choiceText": "What students produce through AI collaboration",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "3ni43t5d44dic",
+    "questionText": "Process-based assessment examines:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309410",
+        "choiceText": "How students work with AI over time",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "51dk86xi2w1i",
+    "questionText": "Reflection-based assessment evaluates:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309415",
+        "choiceText": "Metacognitive awareness",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "3il74ecnhvvla",
+    "questionText": "As an AI Fluency assignment component, peer review helps students:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309418",
+        "choiceText": "Develop Discernment through evaluating others' work",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "1mpelytn4cd7w",
+    "questionText": "Teaching AI Fluency through scenarios can help students understand:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309422",
+        "choiceText": "How competencies connect in practice",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "376x8nj1rflak",
+    "questionText": "Student policy statements are powerful AI Fluency assignment components because they:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309819",
+        "choiceText": "All of these",
+        "question": 11
+      }
+    ]
+  },
+  {
+    "lessonId": "8cglc9axenl0",
+    "lessonUrl": "https://anthropic.skilljar.com/teaching-ai-fluency/327285",
+    "quizId": "3urvk1faaxbv",
+    "questionId": "33gvxt1nrd29i",
+    "questionText": "In engaging in conversations to integrate the 4Ds into a specific discipline, it is important to ask:",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309428",
+        "choiceText": "All of these",
+        "question": 12
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "2203mlopfjnd7",
+    "questionText": "What does assistant message prefilling do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285405",
+        "choiceText": "Provides the beginning of Claude's response to guide its direction",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "9oxzl6mf1l9r",
+    "questionText": "How does Constitutional AI differ from traditional AI training?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285412",
+        "choiceText": "It embeds ethical principles directly into training from the start",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "334czw70k0wf3",
+    "questionText": "Which Claude model is best for tasks requiring maximum speed?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285414",
+        "choiceText": "Claude 3.5 Haiku",
+        "question": 9
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "v932suhwaa5g",
+    "questionText": "What is the main difference between pre-training and fine-tuning?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285419",
+        "choiceText": "Pre-training creates basic language understanding, fine-tuning teaches assistant behavior",
+        "question": 10
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "39k52t4xq6oti",
+    "questionText": "When does Claude stop generating text with stop sequences?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285422",
+        "choiceText": "Immediately when it generates any of the specified stop strings",
+        "question": 11
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "24gvpddt7bumk",
+    "questionText": "What is the main purpose of prompt evaluation?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285424",
+        "choiceText": "To objectively measure and improve prompt effectiveness",
+        "question": 12
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "17djpt9dkyzr1",
+    "questionText": "Why don't multi-turn conversations work automatically with Claude?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285431",
+        "choiceText": "The API doesn't store any previous messages",
+        "question": 13
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "3b0im4czk7hi6",
+    "questionText": "What does latency measure in AI systems?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285434",
+        "choiceText": "The time delay between request and response",
+        "question": 14
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "3s23v5ylxw89t",
+    "questionText": "Why are XML tags useful in AI prompts?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285443",
+        "choiceText": "They provide structure and clear boundaries between different sections of content in prompts",
+        "question": 15
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "253exkhfj5xwi",
+    "questionText": "What is interpretability in the context of AI research?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285440",
+        "choiceText": "A field of research aimed at making it possible for humans to understand how AI models make decisions",
+        "question": 16
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "1g9k66gcaxg1t",
+    "questionText": "You're building a chatbot that needs to look up current weather data. What feature would help Claude access this real-time information?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285454",
+        "choiceText": "Tool use to call weather APIs",
+        "question": 17
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "2cjjp0e695v77",
+    "questionText": "You have an 800-page financial report and want to ask an AI specific questions about it. What does RAG help you do?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285458",
+        "choiceText": "Send only the relevant sections to the AI for each question",
+        "question": 18
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "2z3l0bal4rvae",
+    "questionText": "Claude wants to use multiple tools in a single response. What feature allows this?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285465",
+        "choiceText": "Batch tool use",
+        "question": 19
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "2a2aac2yuql4q",
+    "questionText": "In MCP architecture, what are the three main components?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285470",
+        "choiceText": "Host, Client, and Server",
+        "question": 20
+      }
+    ]
+  },
+  {
+    "lessonId": "8nyna3us8zsj",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/290881",
+    "quizId": "100lpfhgf2fl",
+    "questionId": "y75ft4550765",
+    "questionText": "What is Model Context Protocol (MCP)?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285471",
+        "choiceText": "A standardized protocol that enables secure connections between AI applications and external data sources",
+        "question": 21
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "3e46vhi15gvi5",
+    "questionText": "Your MCP server has tools, resources, and prompts. A user clicks a \"Format Document\" button in your app. Which primitive is being used?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285371",
+        "choiceText": "Prompts - because the user directly triggered it",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "2pmc1d5wk6kd9",
+    "questionText": "According to the AI Fluency Framework, what does AI Fluency mean?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309343",
+        "choiceText": "The ability to work with AI effectively, efficiently, ethically, and safely",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "29dw66qdcs0p6",
+    "questionText": "Which of the following is NOT one of the 4Ds in the AI Fluency Framework?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309347",
+        "choiceText": "Documentation",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "22bb7x5r9n2i2",
+    "questionText": "Which approach best demonstrates using AI as a learning partner rather than a substitute?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309351",
+        "choiceText": "Requesting AI act as a debate partner to challenge your arguments",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "3se5h8tf5zp43",
+    "questionText": "What's an effective way to verify you're actually learning when using AI?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309356",
+        "choiceText": "See if you can explain the concept being learned to someone else",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "2jysp9kz1bo26",
+    "questionText": "What is this course's recommended approach for using AI in job application materials?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309361",
+        "choiceText": "AI can brainstorm and draft, but you must authentically represent yourself",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "3jzrly1azaqf1",
+    "questionText": "Why should you track and sometimes disclose your AI interactions in career contexts?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309364",
+        "choiceText": "Transparency is an important part of AI Fluency which is itself becoming a valuable career skill",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "24tyc4vgw4f4i",
+    "questionText": "What does being \"the human in the loop\" mean?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309368",
+        "choiceText": "You make decisions, steer the ship, and take responsibility in AI interactions",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "jw6mncuely9j",
+    "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
+    "quizId": "uxfu2m2bwqkd",
+    "questionId": "uycu8p78oit6",
+    "questionText": "According to the lesson, what makes human contribution uniquely valuable when working with AI?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "309373",
+        "choiceText": "Your specific insight, judgment, and care",
+        "question": 8
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "f2tv769slu29",
+    "questionText": "You wrote a prompt and tested it once. It worked fine, so you deployed it to production. What's the main risk with this approach?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284423",
+        "choiceText": "Users will provide unexpected inputs that break it",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "1p15998sj693k",
+    "questionText": "You need test cases for your prompt evaluation. You have two options: write them by hand or use Claude to generate them. Which model should you use for generation?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284432",
+        "choiceText": "A faster model like Haiku",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "1rz5i3koms2z1",
+    "questionText": "You're running a prompt evaluation workflow. You've used Claude to generate some responses. What's the next step?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284447",
+        "choiceText": "Feed the responses through a grader",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "1qz7446rwhofm",
+    "questionText": "You want to measure how well your prompts actually work in practice. Which approach should you focus on?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284449",
+        "choiceText": "Prompt evaluation methods",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "3k9za7h0je7x7",
+    "questionText": "You're using a model grader to evaluate responses. To get better scores than just middle-range numbers, what should you ask for alongside the score?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284452",
+        "choiceText": "Strengths, weaknesses, and reasoning",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "mjpmyzs7atwc",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-with-the-anthropic-api/289118",
+    "quizId": "1xvj3tdmwnrnu",
+    "questionId": "a8ttqe8j33ia",
+    "questionText": "Which type of grader uses another AI model to assess the quality of outputs?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "284454",
+        "choiceText": "Model grader",
+        "question": 6
+      }
+    ]
+  }
+]
