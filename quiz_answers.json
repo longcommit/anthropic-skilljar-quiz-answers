@@ -4050,21 +4050,6 @@
     ]
   },
   {
-    "lessonId": "e4zq0r74g86d",
-    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
-    "quizId": "1ixoj5l0mi1jx",
-    "questionId": "3e46vhi15gvi5",
-    "questionText": "Your MCP server has tools, resources, and prompts. A user clicks a \"Format Document\" button in your app. Which primitive is being used?",
-    "questionType": "single-choice",
-    "correctAnswers": [
-      {
-        "choiceId": "285371",
-        "choiceText": "Prompts - because the user directly triggered it",
-        "question": 8
-      }
-    ]
-  },
-  {
     "lessonId": "jw6mncuely9j",
     "lessonUrl": "https://anthropic.skilljar.com/ai-fluency-for-students/327232",
     "quizId": "uxfu2m2bwqkd",
@@ -4271,6 +4256,126 @@
         "choiceId": "284454",
         "choiceText": "Model grader",
         "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "rjxv754p7u0c",
+    "questionText": "You're building a chat app where users ask Claude about their GitHub data. Without MCP, what's the main problem you'd face?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285343",
+        "choiceText": "You'd have to write and maintain all the GitHub tool functions yourself",
+        "question": 1
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "2a1io4vh2l3uj",
+    "questionText": "You're creating an MCP server tool using the Python SDK. What's the easiest way to define a new tool?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285353",
+        "choiceText": "Use the @mcp.tool decorator on a function",
+        "question": 2
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "35d52s2aoy0id",
+    "questionText": "Claude automatically decides to use a calculator tool when you ask \"What's 15 × 23?\" Who is controlling this tool usage?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285349",
+        "choiceText": "Claude (the AI model) itself",
+        "question": 3
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "1ed9z71th5jka",
+    "questionText": "You just wrote an MCP server and want to test if your tools work correctly. What's the best first step?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285358",
+        "choiceText": "Use the MCP Inspector in your browser",
+        "question": 4
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "2ucm11eh47paw",
+    "questionText": "You want to let users type \"@document_name\" to automatically include document content in their message. Should you use a tool or a resource?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285362",
+        "choiceText": "Resource - because the app fetches data for the UI",
+        "question": 5
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "324tywuz58apb",
+    "questionText": "You're running an MCP client and server on the same computer. How do they most commonly communicate with each other?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285357",
+        "choiceText": "Through standard input/output",
+        "question": 6
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "74q4tgyz9cpv",
+    "questionText": "Your MCP client needs to find out what capabilities an MCP server offers. What message type should it send?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285366",
+        "choiceText": "ListToolsRequest",
+        "question": 7
+      }
+    ]
+  },
+  {
+    "lessonId": "e4zq0r74g86d",
+    "lessonUrl": "https://anthropic.skilljar.com/claude-in-amazon-bedrock/289299",
+    "quizId": "1ixoj5l0mi1jx",
+    "questionId": "3e46vhi15gvi5",
+    "questionText": "Your MCP server has tools, resources, and prompts. A user clicks a \"Format Document\" button in your app. Which primitive is being used?",
+    "questionType": "single-choice",
+    "correctAnswers": [
+      {
+        "choiceId": "285371",
+        "choiceText": "Prompts - because the user directly triggered it",
+        "question": 8
       }
     ]
   }
